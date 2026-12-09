@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="../UMS.BLLMidterm/UMS.BLLMidterm.csproj" Id="17161240-3e42-4c1e-8515-56d2fb439869" />
+  <Project Path="../UMS.DALmidterm/UMS.DALmidterm.csproj" Id="eef7c21f-24f7-46ce-a393-a59e751ed145" />
   <Project Path="Midterm.csproj" />
 </Solution>
