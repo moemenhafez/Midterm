@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
     <UserSecretsId>f033badc-346d-467d-a1a8-b6e3534177e9</UserSecretsId>
+    <DefaultItemExcludes>$(DefaultItemExcludes);Libraries/**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
@@ -14,10 +15,11 @@
       <PrivateAssets>all</PrivateAssets>
       <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
     </PackageReference>
+    <PackageReference Include="Scalar.AspNetCore" Version="3.4.4" />
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\UMS.BLLMidterm\UMS.BLLMidterm.csproj" />
+    <ProjectReference Include="Libraries\UMS.BLLMidterm\UMS.BLLMidterm.csproj" />
   </ItemGroup>
 
 </Project>

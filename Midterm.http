@@ -5,7 +5,7 @@ Accept: application/json
 
 ###
 
-GET {{Midterm_HostAddress}}/weatherforecast/
+GET {{Midterm_HostAddress}}/api/registration
 Accept: application/json
 
 ###
